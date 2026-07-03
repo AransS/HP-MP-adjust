@@ -1,0 +1,20 @@
+{
+  "FUHPMP": {
+    "ToolTitle": "Adjust HP/MP",
+    "DialogTitle": "Adjust HP / MP",
+    "Resource": "Resource",
+    "HP": "HP",
+    "MP": "MP",
+    "Amount": "Amount",
+    "Add": "Add",
+    "Subtract": "Subtract",
+    "Notes": "Applies to all currently selected tokens. If nothing is selected, your assigned character is used instead. Values are clamped between 0 and the resource's maximum.",
+    "InvalidAmount": "Please enter a valid, non-negative amount.",
+    "NoTargets": "No tokens selected and no assigned character found.",
+    "NoPermission": "You do not have permission to modify",
+    "NoResourceData": "Could not find HP/MP data on actor",
+    "Gained": "gained",
+    "Lost": "lost",
+    "ChatTitle": "HP/MP Adjustment"
+  }
+}

@@ -1,0 +1,39 @@
+.fu-hp-mp-adjuster-form .form-group {
+  margin-bottom: 10px;
+}
+
+.fu-hp-mp-adjuster-form label {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 3px;
+}
+
+.fu-hp-mp-adjuster-form select,
+.fu-hp-mp-adjuster-form input[type="number"] {
+  width: 100%;
+}
+
+.fu-hp-mp-adjuster-form .notes {
+  font-size: 11px;
+  font-style: italic;
+  opacity: 0.8;
+  margin-top: 6px;
+}
+
+.fu-hp-mp-adjuster-chat .fu-hp-mp-header {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.fu-hp-mp-adjuster-chat ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.fu-hp-mp-adjuster-chat .fu-gain {
+  color: #2e7d32;
+}
+
+.fu-hp-mp-adjuster-chat .fu-loss {
+  color: #c62828;
+}
