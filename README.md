@@ -21,7 +21,7 @@ or from your assigned character if nothing is selected.
 
 1. In Foundry, go to **Add-on Modules → Install Module**.
 2. Paste the manifest URL:
-   `https://github.com/YOUR-USERNAME/fu-hp-mp-adjuster/releases/latest/download/module.json`
+   `https://github.com/AranS/fu-hp-mp-adjuster/releases/latest/download/module.json`
 3. Click **Install**.
 
 ### Option B — Manual install
